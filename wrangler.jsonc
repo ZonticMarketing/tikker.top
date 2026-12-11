@@ -1,5 +1,6 @@
 {
   "name": "orange-field-1ef2",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-11",
   "assets": {
     "directory": "."
